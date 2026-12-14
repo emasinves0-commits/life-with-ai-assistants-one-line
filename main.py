@@ -3,8 +3,8 @@ import os
 # One line, at most 140 characters, about daily life with an AI assistant.
 
 LINE = (
-    "My assistant booked my dentist, my flight, and my apology to Mum "
-    "— then noted the apology was the only one I kept rescheduling."
+    "My assistant summarised my wife's two-word text 'fine. whatever.' "
+    "into four paragraphs and a recommended apology budget of $80."
 )
 
 
